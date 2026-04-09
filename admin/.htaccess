@@ -1,0 +1,5 @@
+# Protect admin directory
+Options -Indexes
+RewriteEngine On
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^ login.html [L]

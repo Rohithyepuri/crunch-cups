@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crunch Cups - Edible Eco-Friendly Cups</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-logo">
+                <img src="assets/images/logo.jpeg" alt="Crunch Cups Logo" class="logo-img" onerror="this.src='https://via.placeholder.com/60x60?text=CC'">
+                <span class="logo-text">Crunch Cups</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#why-us">Why Us</a></li>
+                <li><a href="#order">Order Now</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-buttons">
+                <a href="#order" class="btn-secondary">Order Now</a>
+                <a href="#contact" class="btn-primary">Contact Us</a>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Drink. Eat. <span class="highlight">No Waste.</span></h1>
+                <p class="hero-description">Revolutionary edible cups made from natural ingredients. Sip your coffee, eat the cup. Zero plastic, zero guilt.</p>
+                <div class="hero-buttons">
+                    <a href="#order" class="btn-primary btn-large">Order Now <i class="fas fa-arrow-right"></i></a>
+                    <a href="#about" class="btn-outline btn-large">Learn More</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">10K+</span>
+                        <span class="stat-label">Cups Sold</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">500+</span>
+                        <span class="stat-label">Happy Cafes</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">100%</span>
+                        <span class="stat-label">Eco-Friendly</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="image-placeholder">
+                    <i class="fas fa-mug-hot"></i>
+                    <p>Edible Cup Preview</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-header">
+                <span class="section-tag">Our Story</span>
+                <h2>Mission to Reduce Plastic Waste</h2>
+                <p>India generates 26,000 tonnes of plastic waste daily. We're changing that one cup at a time.</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>100% Natural, 100% Edible</h3>
+                    <p>Crunch Cups are made from organic wheat flour, jaggery, and natural flavors. Our cups stay crisp for up to 45 minutes with hot liquids and can be enjoyed as a crunchy snack afterward.</p>
+                    <div class="eco-benefits">
+                        <div class="benefit">
+                            <i class="fas fa-leaf"></i>
+                            <span>Zero Plastic</span>
+                        </div>
+                        <div class="benefit">
+                            <i class="fas fa-recycle"></i>
+                            <span>100% Biodegradable</span>
+                        </div>
+                        <div class="benefit">
+                            <i class="fas fa-seedling"></i>
+                            <span>Compostable</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-card">
+                        <i class="fas fa-trash-alt"></i>
+                        <div class="stat-info">
+                            <span class="stat-big">1,50,000+</span>
+                            <p>Plastic cups saved</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <i class="fas fa-tree"></i>
+                        <div class="stat-info">
+                            <span class="stat-big">5,000+</span>
+                            <p>Trees protected</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Our Products</span>
+                <h2>Deliciously Sustainable</h2>
+                <p>Choose from our range of eco-friendly edible cups</p>
+            </div>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-icon">
+                        <i class="fas fa-mug-hot"></i>
+                    </div>
+                    <h3>Edible Tea Cup</h3>
+                    <div class="product-price">₹4 <span>per cup</span></div>
+                    <p>Perfect for chai, coffee, or any hot beverage. Stays firm for 45 minutes.</p>
+                    <ul class="product-features">
+                        <li><i class="fas fa-check"></i> 100% Edible</li>
+                        <li><i class="fas fa-check"></i> Vanilla flavor</li>
+                        <li><i class="fas fa-check"></i> 45 min durability</li>
+                    </ul>
+                    <button onclick="openOrderModal('Edible Tea Cup', 4)" class="btn-primary">Order Now</button>
+                </div>
+                <div class="product-card featured">
+                    <div class="popular-badge">Most Popular</div>
+                    <div class="product-icon">
+                        <i class="fas fa-boxes"></i>
+                    </div>
+                    <h3>Bulk Order Pack</h3>
+                    <div class="product-price">₹3.5 <span>per cup*</span></div>
+                    <p>500 cups minimum order. Perfect for cafes, events, and corporate.</p>
+                    <ul class="product-features">
+                        <li><i class="fas fa-check"></i> Custom branding</li>
+                        <li><i class="fas fa-check"></i> Free shipping</li>
+                        <li><i class="fas fa-check"></i> 30-day payment</li>
+                    </ul>
+                    <button onclick="openOrderModal('Bulk Order Pack', 3.5, 500)" class="btn-primary">Order Now</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-icon">
+                        <i class="fas fa-calendar-alt"></i>
+                    </div>
+                    <h3>Event Special Pack</h3>
+                    <div class="product-price">₹4 <span>per cup</span></div>
+                    <p>Customized for weddings, festivals, and large gatherings.</p>
+                    <ul class="product-features">
+                        <li><i class="fas fa-check"></i> Event branding</li>
+                        <li><i class="fas fa-check"></i> Express delivery</li>
+                        <li><i class="fas fa-check"></i> Setup support</li>
+                    </ul>
+                    <button onclick="openOrderModal('Event Special Pack', 4)" class="btn-primary">Order Now</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Order Modal -->
+    <div id="orderModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Place Your Order</h2>
+            <form id="customerOrderForm">
+                <div class="form-group">
+                    <label>Product</label>
+                    <input type="text" id="modalProductName" readonly>
+                </div>
+                <div class="form-group">
+                    <label>Price per cup (₹)</label>
+                    <input type="text" id="modalProductPrice" readonly>
+                </div>
+                <div class="form-group">
+                    <label>Quantity (cups)</label>
+                    <input type="number" id="orderQuantity" min="50" required onchange="calculateTotal()">
+                    <small>Minimum order: 50 cups</small>
+                </div>
+                <div class="form-group">
+                    <label>Total Amount (₹)</label>
+                    <input type="text" id="totalAmount" readonly>
+                </div>
+                <div class="form-group">
+                    <label>Full Name *</label>
+                    <input type="text" id="customerName" required>
+                </div>
+                <div class="form-group">
+                    <label>Email *</label>
+                    <input type="email" id="customerEmail" required>
+                </div>
+                <div class="form-group">
+                    <label>Phone Number *</label>
+                    <input type="tel" id="customerPhone" required>
+                </div>
+                <div class="form-group">
+                    <label>Delivery Address *</label>
+                    <textarea id="deliveryAddress" rows="3" required placeholder="Street address, city, pincode, landmark"></textarea>
+                </div>
+                <div class="form-group">
+                    <label>Special Instructions (optional)</label>
+                    <textarea id="specialInstructions" rows="2" placeholder="Any special requests or delivery instructions"></textarea>
+                </div>
+                <button type="submit" class="submit-order-btn">Place Order</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Why Choose Us Section -->
+    <section id="why-us" class="why-us">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Why Choose Us</span>
+                <h2>Better for You, Better for Planet</h2>
+            </div>
+            <div class="features-grid">
+                <div class="feature">
+                    <div class="feature-icon">
+                        <i class="fas fa-apple-alt"></i>
+                    </div>
+                    <h3>100% Edible</h3>
+                    <p>Made from natural ingredients - wheat flour, jaggery, and organic flavors.</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">
+                        <i class="fas fa-globe-asia"></i>
+                    </div>
+                    <h3>Biodegradable</h3>
+                    <p>Decomposes in 30 days vs 500 years for plastic cups.</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">
+                        <i class="fas fa-rupee-sign"></i>
+                    </div>
+                    <h3>Affordable</h3>
+                    <p>Just ₹4 per cup - cheaper than most paper cups!</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">
+                        <i class="fas fa-truck"></i>
+                    </div>
+                    <h3>Pan-India Delivery</h3>
+                    <p>Fast shipping to all major cities including Delhi, Mumbai, Bangalore.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Order Section -->
+    <section id="order" class="order-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Place Order</span>
+                <h2>Ready to Make the Switch?</h2>
+                <p>Fill out the form below to place your order</p>
+            </div>
+            <div class="order-container">
+                <form id="directOrderForm" class="order-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Select Product *</label>
+                            <select id="orderProduct" required onchange="updateOrderPrice()">
+                                <option value="">Choose a product</option>
+                                <option value="Edible Tea Cup" data-price="4">Edible Tea Cup - ₹4/cup</option>
+                                <option value="Bulk Order Pack" data-price="3.5">Bulk Order Pack - ₹3.5/cup (Min 500 cups)</option>
+                                <option value="Event Special Pack" data-price="4">Event Special Pack - ₹4/cup</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Quantity (cups) *</label>
+                            <input type="number" id="orderQty" min="50" required onchange="calculateOrderTotal()">
+                        </div>
+                        <div class="form-group">
+                            <label>Total Amount (₹)</label>
+                            <input type="text" id="orderTotal" readonly>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Full Name *</label>
+                            <input type="text" id="fullName" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Email *</label>
+                            <input type="email" id="emailAddress" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Phone Number *</label>
+                            <input type="tel" id="phoneNumber" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Delivery Address *</label>
+                        <textarea id="address" rows="3" required placeholder="House/Flat No., Street, City, District, State, Pincode"></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label>Additional Notes (Optional)</label>
+                        <textarea id="notes" rows="2" placeholder="Any special requests or delivery instructions"></textarea>
+                    </div>
+                    <button type="submit" class="submit-order-btn">Place Order Now</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Get In Touch</span>
+                <h2>Contact Us</h2>
+                <p>Ready to order or have questions? We're here to help!</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <i class="fas fa-phone-alt"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <a href="tel:+919346128629">+91 93461 28629</a>
+                            <p>Mon-Sat, 9AM-6PM</p>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <a href="mailto:anilkumarchowdhary1234@gmail.com">anilkumarchowdhary1234@gmail.com</a>
+                            <p>24/7 response within 2 hours</p>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <i class="fab fa-instagram"></i>
+                        <div>
+                            <h4>Instagram</h4>
+                            <a href="https://instagram.com/crunchcups" target="_blank">@crunchcups</a>
+                            <p>Follow for updates & offers</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Email Address" required>
+                    <input type="tel" placeholder="Phone Number">
+                    <select required>
+                        <option value="">Interested in...</option>
+                        <option>Sample Order (50 cups)</option>
+                        <option>Bulk Order (500+ cups)</option>
+                        <option>Event Partnership</option>
+                        <option>Cafe Partnership</option>
+                    </select>
+                    <textarea rows="4" placeholder="Your Message"></textarea>
+                    <button type="submit" class="btn-primary">Send Message <i class="fas fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <img src="assets/images/logo.jpeg" alt="Crunch Cups" onerror="this.src='https://via.placeholder.com/50x50?text=CC'">
+                        <span>Crunch Cups</span>
+                    </div>
+                    <p>Drink. Eat. No Waste.</p>
+                    <p>Making India plastic-free, one cup at a time.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#products">Products</a>
+                    <a href="#order">Order Now</a>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <a href="#contact">Contact Us</a>
+                    <a href="#">Bulk Order Guide</a>
+                    <a href="#">Shipping Policy</a>
+                    <a href="#">FAQs</a>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Crunch Cups. All rights reserved. | Made with ❤️ for a plastic-free India</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
